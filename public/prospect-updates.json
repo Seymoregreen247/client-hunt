@@ -659,6 +659,161 @@
       "email": "info@cedarwoodboston.com",
       "aliases": [],
       "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-brooke-high-school",
+      "name": "Brooke High School",
+      "sector": "Schools",
+      "city": "Mattapan",
+      "website": "https://www.ebrooke.org/ourschools/our-campuses/brooke-high-school/",
+      "sourceUrl": "https://www.ebrooke.org/ourschools/our-campuses/brooke-high-school/",
+      "phone": "617-874-5515",
+      "email": "bhsops@ebrooke.org",
+      "aliases": [
+        "Brooke Charter High School"
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-bridge-boston-charter-school",
+      "name": "Bridge Boston Charter School",
+      "sector": "Schools",
+      "city": "Roxbury",
+      "website": "https://www.bridgebostoncharterschool.org/contact/",
+      "sourceUrl": "https://www.bridgebostoncharterschool.org/contact/",
+      "phone": "857-229-1601",
+      "email": "questions@bridgebostoncs.org",
+      "aliases": [],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-cruz-companies",
+      "name": "Cruz Companies",
+      "sector": "Construction",
+      "city": "Roxbury",
+      "website": "https://www.cruzcompanies.com/contact/",
+      "sourceUrl": "https://www.cruzcompanies.com/contact/",
+      "phone": "617-445-6901",
+      "email": "",
+      "aliases": [
+        "John B Cruz Construction",
+        "John B. Cruz Construction"
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-cradock-builders-millworkers",
+      "name": "Cradock Builders / Millworkers",
+      "sector": "Construction",
+      "city": "Hyde Park",
+      "website": "https://www.cradockbuilders.com/reachout",
+      "sourceUrl": "https://www.cradockbuilders.com/reachout",
+      "phone": "617-524-2405",
+      "email": "info@cradockbuilders.com",
+      "aliases": [
+        "Cradock Builders/Millworkers",
+        "Cradock Builders"
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-citywide-contracting",
+      "name": "Citywide Contracting",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://buildcitywide.com/contact/",
+      "sourceUrl": "https://buildcitywide.com/contact/",
+      "phone": "617-910-7765",
+      "email": "info@buildcitywide.com",
+      "aliases": [
+        "Citywide Contracting LLC"
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-g-greene-construction",
+      "name": "G. Greene Construction",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.ggreene.com/contact/",
+      "sourceUrl": "https://www.ggreene.com/contact/",
+      "phone": "617-782-1100",
+      "email": "",
+      "aliases": [
+        "G Greene Construction",
+        "G. Greene Construction Co., Inc."
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-rebecca-s-culinary-group",
+      "name": "Rebecca’s Culinary Group",
+      "sector": "Restaurants & Food",
+      "city": "Greater Boston",
+      "website": "https://rebeccasculinarygroup.com/contact/",
+      "sourceUrl": "https://rebeccasculinarygroup.com/contact/",
+      "phone": "617-731-1300",
+      "email": "info@rebeccasculinarygroup.com",
+      "aliases": [
+        "Rebecca's Culinary Group"
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-chicken-rice-guys",
+      "name": "Chicken & Rice Guys",
+      "sector": "Restaurants & Food",
+      "city": "Boston",
+      "website": "https://cnrguys.com/about-us/",
+      "sourceUrl": "https://cnrguys.com/about-us/",
+      "phone": "617-903-8538",
+      "email": "info@cnrguys.com",
+      "aliases": [
+        "Chicken and Rice Guys"
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-mistral-boston",
+      "name": "Mistral Boston",
+      "sector": "Restaurants & Food",
+      "city": "Boston",
+      "website": "https://mistralbistro.com/contact/",
+      "sourceUrl": "https://mistralbistro.com/contact/",
+      "phone": "617-867-9300",
+      "email": "",
+      "aliases": [
+        "Mistral"
+      ],
+      "researchDate": "2026-12-22"
+    },
+    {
+      "id": "202612-metro-demolition-llc",
+      "name": "Metro Demolition LLC",
+      "sector": "Construction",
+      "city": "Hyde Park",
+      "website": "",
+      "sourceUrl": "https://opengovus.com/sam-entity/QEZ9YE36VGC6",
+      "phone": "617-823-1621",
+      "email": "",
+      "aliases": [
+        "Metro Demolition"
+      ],
+      "researchDate": "2026-12-24"
+    },
+    {
+      "id": "202612-cristo-rey-boston-high-school",
+      "name": "Cristo Rey Boston High School",
+      "sector": "Schools",
+      "city": "Dorchester",
+      "website": "https://cristoreyboston.org/contact-us/",
+      "sourceUrl": "https://cristoreyboston.org/contact-us/",
+      "phone": "617-825-2580",
+      "email": "",
+      "aliases": [
+        "Cristo Rey Boston"
+      ],
+      "researchDate": "2026-12-24"
     }
   ]
 }
