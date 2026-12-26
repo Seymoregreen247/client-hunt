@@ -1,0 +1,664 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "202612-sarah-roberts-elementary-school",
+      "name": "Sarah Roberts Elementary School",
+      "sector": "Schools",
+      "city": "Roslindale",
+      "website": "https://sarahroberts.bostonpublicschools.org/about-us",
+      "sourceUrl": "https://sarahroberts.bostonpublicschools.org/about-us",
+      "phone": "617-635-8131",
+      "email": "",
+      "aliases": [
+        "Sarah Roberts Elementary",
+        "Sumner Elementary School",
+        "Charles Sumner Elementary School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-sacred-heart-stem-school",
+      "name": "Sacred Heart STEM School",
+      "sector": "Schools",
+      "city": "Roslindale",
+      "website": "https://sacredheart-boston.org/contact-us/",
+      "sourceUrl": "https://sacredheart-boston.org/contact-us/",
+      "phone": "617-323-2500",
+      "email": "",
+      "aliases": [
+        "Sacred Heart School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-conley-elementary-school",
+      "name": "Conley Elementary School",
+      "sector": "Schools",
+      "city": "Roslindale",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "617-635-8099",
+      "email": "",
+      "aliases": [
+        "George Conley Elementary",
+        "George Conley Elementary School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-brooke-charter-school-roslindale",
+      "name": "Brooke Charter School Roslindale",
+      "sector": "Schools",
+      "city": "Roslindale",
+      "website": "",
+      "sourceUrl": "https://masscharterschools.org/schools/",
+      "phone": "617-325-7977",
+      "email": "",
+      "aliases": [
+        "Brooke Roslindale (Brooke Charter)",
+        "Brooke Charter School - Roslindale"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-bates-elementary-school",
+      "name": "Bates Elementary School",
+      "sector": "Schools",
+      "city": "Roslindale",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "617-635-8064",
+      "email": "",
+      "aliases": [
+        "Phineas Bates Elementary School",
+        "Phineas Bates Elementary"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-mozart-elementary-school",
+      "name": "Mozart Elementary School",
+      "sector": "Schools",
+      "city": "Roslindale",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "",
+      "email": "",
+      "aliases": [
+        "Mozart School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-haley-pilot-school",
+      "name": "Haley Pilot School",
+      "sector": "Schools",
+      "city": "Roslindale",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "",
+      "email": "",
+      "aliases": [
+        "Dennis C. Haley Elementary",
+        "Dennis C Haley Elementary School",
+        "Dennis C. Haley Elementary School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-henry-grew-elementary-school",
+      "name": "Henry Grew Elementary School",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "https://grew.bostonpublicschools.org/about-us",
+      "sourceUrl": "https://grew.bostonpublicschools.org/about-us",
+      "phone": "617-635-8715",
+      "email": "",
+      "aliases": [
+        "Henry Grew School",
+        "Grew Elementary School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-boston-renaissance-charter-public-school",
+      "name": "Boston Renaissance Charter Public School",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "https://bostonrenaissance.org",
+      "sourceUrl": "https://bostonrenaissance.org",
+      "phone": "617-357-0900",
+      "email": "",
+      "aliases": [
+        "Boston Renaissance Charter School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-boston-preparatory-charter-public-school",
+      "name": "Boston Preparatory Charter Public School",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "https://bostonprep.org",
+      "sourceUrl": "https://bostonprep.org",
+      "phone": "617-333-6688",
+      "email": "",
+      "aliases": [
+        "Boston Prep Charter Public School",
+        "Boston Preparatory Charter School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-academy-of-the-pacific-rim",
+      "name": "Academy of the Pacific Rim",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "https://pacrim.org",
+      "sourceUrl": "https://pacrim.org",
+      "phone": "617-361-0050",
+      "email": "",
+      "aliases": [
+        "Academy of the Pacific Rim Charter Public School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-match-community-day-charter-public-school",
+      "name": "Match Community Day Charter Public School",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "",
+      "sourceUrl": "https://hydeparkmainstreets.com/community-directory/",
+      "phone": "617-983-0300",
+      "email": "",
+      "aliases": [
+        "Match Community Day"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-channing-elementary-school",
+      "name": "Channing Elementary School",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "617-635-8722",
+      "email": "",
+      "aliases": [
+        "William Ellery Channing Elementary School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-roosevelt-k-8-school",
+      "name": "Roosevelt K-8 School",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "",
+      "email": "",
+      "aliases": [
+        "Franklin D. Roosevelt K-8 School",
+        "Franklin D Roosevelt K-8 School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-ruth-batson-academy",
+      "name": "Ruth Batson Academy",
+      "sector": "Schools",
+      "city": "Dorchester",
+      "website": "https://www.bostonpublicschools.org/schools-container/school-profile/ruth-batson-academy",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/school-profile/ruth-batson-academy",
+      "phone": "",
+      "email": "",
+      "aliases": [
+        "Boston Community Leadership Academy",
+        "BCLA",
+        "BCLA-McCormack"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-new-mission-high-school",
+      "name": "New Mission High School",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-boston-trinity-academy",
+      "name": "Boston Trinity Academy",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "https://bostontrinity.org/about/",
+      "sourceUrl": "https://bostontrinity.org/about/",
+      "phone": "617-364-3700",
+      "email": "info@bostontrinity.org",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-new-beginnings-academy",
+      "name": "New Beginnings Academy",
+      "sector": "Schools",
+      "city": "Hyde Park",
+      "website": "https://www.newbeginningsacademygodishere.com/contact",
+      "sourceUrl": "https://www.newbeginningsacademygodishere.com/contact",
+      "phone": "617-364-6767",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-catholic-memorial",
+      "name": "Catholic Memorial",
+      "sector": "Schools",
+      "city": "West Roxbury",
+      "website": "https://catholicmemorial.org",
+      "sourceUrl": "https://catholicmemorial.org",
+      "phone": "",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-holy-name-parish-school",
+      "name": "Holy Name Parish School",
+      "sector": "Schools",
+      "city": "West Roxbury",
+      "website": "https://holynameparishschool.org/about-us/",
+      "sourceUrl": "https://holynameparishschool.org/about-us/",
+      "phone": "",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-saint-theresa-of-avila-school",
+      "name": "Saint Theresa of Avila School",
+      "sector": "Schools",
+      "city": "West Roxbury",
+      "website": "https://www.sttheresaschoolboston.com/visit-sta",
+      "sourceUrl": "https://www.sttheresaschoolboston.com/visit-sta",
+      "phone": "617-323-1050",
+      "email": "",
+      "aliases": [
+        "St. Theresa of Avila School",
+        "St. Theresa School",
+        "Saint Theresa School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-beethoven-elementary-school",
+      "name": "Beethoven Elementary School",
+      "sector": "Schools",
+      "city": "West Roxbury",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "617-635-8149",
+      "email": "",
+      "aliases": [
+        "Beethoven-Ohrenberger School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-kilmer-k-8-school-k-3",
+      "name": "Kilmer K-8 School (K-3)",
+      "sector": "Schools",
+      "city": "West Roxbury",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "",
+      "email": "",
+      "aliases": [
+        "Joyce Kilmer Lower School",
+        "Kilmer Lower School",
+        "Joyce Kilmer Elementary School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-chittick-elementary-school",
+      "name": "Chittick Elementary School",
+      "sector": "Schools",
+      "city": "Mattapan",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-boston-teachers-union-k-8-pilot-school",
+      "name": "Boston Teachers Union K-8 Pilot School",
+      "sector": "Schools",
+      "city": "Jamaica Plain",
+      "website": "",
+      "sourceUrl": "https://www.bostonpublicschools.org/schools-container/schools-listings",
+      "phone": "",
+      "email": "",
+      "aliases": [
+        "Boston Teachers Union K-8 School"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-turner-construction-boston",
+      "name": "Turner Construction — Boston",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.turnerconstruction.com/locations/boston",
+      "sourceUrl": "https://www.turnerconstruction.com/locations/boston",
+      "phone": "617-247-6400",
+      "email": "",
+      "aliases": [
+        "Turner Construction Company",
+        "Turner Construction"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-suffolk-construction",
+      "name": "Suffolk Construction",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.suffolk.com",
+      "sourceUrl": "https://www.suffolk.com",
+      "phone": "617-445-3500",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-shawmut-design-and-construction",
+      "name": "Shawmut Design and Construction",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.shawmut.com",
+      "sourceUrl": "https://www.shawmut.com",
+      "phone": "617-622-7000",
+      "email": "",
+      "aliases": [
+        "Shawmut"
+      ],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-abacus-builders",
+      "name": "Abacus Builders",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://abacusbuilders.com",
+      "sourceUrl": "https://abacusbuilders.com",
+      "phone": "617-269-1213",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-alpha-craft",
+      "name": "Alpha Craft",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://alphacraftmass.com",
+      "sourceUrl": "https://alphacraftmass.com",
+      "phone": "857-276-6017",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-sea-dar-construction",
+      "name": "Sea-Dar Construction",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.seadar.com",
+      "sourceUrl": "https://www.seadar.com",
+      "phone": "617-423-0870",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-walsh-brothers",
+      "name": "Walsh Brothers",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.walshbrothers.com",
+      "sourceUrl": "https://www.walshbrothers.com",
+      "phone": "617-878-4800",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-meet-boston",
+      "name": "Meet Boston",
+      "sector": "Organizations",
+      "city": "Boston",
+      "website": "https://www.meetboston.com",
+      "sourceUrl": "https://www.meetboston.com",
+      "phone": "888-733-2678",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-sun-property-group",
+      "name": "Sun Property Group",
+      "sector": "Real Estate",
+      "city": "Boston",
+      "website": "https://www.sunpropertygroup.com",
+      "sourceUrl": "https://www.sunpropertygroup.com",
+      "phone": "617-765-0400",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-marsh-mclennan-agency",
+      "name": "Marsh McLennan Agency",
+      "sector": "Corporate",
+      "city": "Boston",
+      "website": "https://www.marshmma.com",
+      "sourceUrl": "https://www.marshmma.com",
+      "phone": "888-850-9400",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-25"
+    },
+    {
+      "id": "202612-maverick-construction",
+      "name": "Maverick Construction",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-361-6700",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-p-gioioso-sons",
+      "name": "P. Gioioso & Sons",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-361-5800",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-utec",
+      "name": "UTEC",
+      "sector": "Trades & Automotive",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-364-8960",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-feeney-s-welding",
+      "name": "Feeney’s Welding",
+      "sector": "Trades & Automotive",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-364-1407",
+      "email": "",
+      "aliases": [
+        "Feeney's Welding"
+      ],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-tony-s-fence",
+      "name": "Tony’s Fence",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-364-6627",
+      "email": "",
+      "aliases": [
+        "Tony's Fence"
+      ],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-gilbane-building-company",
+      "name": "Gilbane Building Company",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://gilbaneco.com",
+      "sourceUrl": "https://gilbaneco.com",
+      "phone": "617-478-3300",
+      "email": "",
+      "aliases": [
+        "Gilbane"
+      ],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-ethos-early-learning",
+      "name": "Ethos Early Learning",
+      "sector": "Schools",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-642-7471",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-bright-horizons-fan-pier",
+      "name": "Bright Horizons Fan Pier",
+      "sector": "Schools",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-737-1296",
+      "email": "fanpier@brighthorizons.com",
+      "aliases": [
+        "Bright Horizons at Fan Pier"
+      ],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-carlo-s-catering",
+      "name": "Carlo’s Catering",
+      "sector": "Restaurants & Food",
+      "city": "East Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-567-0058",
+      "email": "",
+      "aliases": [
+        "Carlo's Catering"
+      ],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-reel-house",
+      "name": "Reel House",
+      "sector": "Restaurants & Food",
+      "city": "East Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-895-4075",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-pomona-eastie",
+      "name": "Pomona Eastie",
+      "sector": "Restaurants & Food",
+      "city": "East Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "857-800-1328",
+      "email": "",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-ws-development",
+      "name": "WS Development",
+      "sector": "Real Estate",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-232-8900",
+      "email": "info@wsdevelopment.com",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-winncompanies",
+      "name": "WinnCompanies",
+      "sector": "Real Estate",
+      "city": "Boston",
+      "website": "https://winncompanies.com",
+      "sourceUrl": "https://winncompanies.com",
+      "phone": "617-742-4500",
+      "email": "",
+      "aliases": [
+        "Winn Companies"
+      ],
+      "researchDate": "2026-12-23"
+    },
+    {
+      "id": "202612-cedarwood-development",
+      "name": "Cedarwood Development",
+      "sector": "Real Estate",
+      "city": "Boston",
+      "website": "",
+      "sourceUrl": "",
+      "phone": "617-752-4349",
+      "email": "info@cedarwoodboston.com",
+      "aliases": [],
+      "researchDate": "2026-12-23"
+    }
+  ]
+}
