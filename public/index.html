@@ -261,7 +261,7 @@ function mergeProspectFeed(state,records){
     const isDuplicate=a.contacts.some(c=>(email&&String(c.email||'').toLowerCase()===email.toLowerCase())||(phone&&phoneKey(c.phone)===phoneKey(phone))||(!email&&!phone&&source&&c.source===source));
     const cid='c-research-'+row.id;
     if((email||phone||source)&&!isDuplicate&&!a.contacts.some(c=>c.id===cid)){
-       a.contacts.push({id:cid,name:'Public office / contact route',title:'Research lead — confirm details before outreach',email,phone,source,verified:false});contacts++;
+       a.contacts.push({id:cid,name:typeof row.contactName==='string'&&row.contactName.trim()?row.contactName.slice(0,250):'Public office / contact route',title:typeof row.contactRole==='string'&&row.contactRole.trim()?row.contactRole.slice(0,150):'Research lead — confirm details before outreach',email,phone,source,verified:false});contacts++;
     }
     known.add(row.id);processed++;
   }
