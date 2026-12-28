@@ -2440,6 +2440,49 @@
         "SBN Mass"
       ],
       "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-economic-mobility-pathways",
+      "name": "Economic Mobility Pathways",
+      "sector": "Organizations",
+      "city": "Boston",
+      "website": "https://empathways.org/",
+      "sourceUrl": "https://empathways.org/contact",
+      "phone": "617-259-2900",
+      "email": "advancement@empathways.org",
+      "aliases": [
+        "EMPath"
+      ],
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-massachusetts-league-community-health-centers",
+      "name": "Massachusetts League of Community Health Centers",
+      "sector": "Healthcare",
+      "city": "Boston",
+      "website": "https://www.massleague.org/",
+      "sourceUrl": "https://www.massleague.org/about/staff/",
+      "phone": "617-426-2225",
+      "email": "massleague@massleague.org",
+      "aliases": [
+        "Mass League",
+        "Massachusetts League of Community Health Centers"
+      ],
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-black-economic-council-massachusetts",
+      "name": "Black Economic Council of Massachusetts",
+      "sector": "Organizations",
+      "city": "Roxbury",
+      "website": "https://becma.org/",
+      "sourceUrl": "https://becma.org/get-support/",
+      "phone": "857-308-4623",
+      "email": "info@becma.org",
+      "aliases": [
+        "BECMA"
+      ],
+      "researchDate": "2026-12-28"
     }
   ]
 }
