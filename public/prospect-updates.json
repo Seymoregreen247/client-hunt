@@ -2318,6 +2318,128 @@
       "researchDate": "2026-12-27",
       "contactName": "Communications and Marketing directory",
       "contactRole": "Public marketing or sponsor referral; not confirmed buyer"
+    },
+    {
+      "id": "202612-atlantic-wharf-community-grant",
+      "name": "Atlantic Wharf",
+      "sector": "Real Estate",
+      "city": "Boston",
+      "website": "https://www.atlanticwharfboston.com/",
+      "sourceUrl": "https://www.atlanticwharfboston.com/community-grant-program/",
+      "contactName": "2027 Community Grant Program",
+      "contactRole": "$2,000; opens Dec 28; deadline Feb 26 2027 5 PM ET; awards Mar 26. Nonprofit/fiscal sponsor required; not commercial promotion.",
+      "aliases": [
+        "Atlantic Wharf Boston"
+      ],
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-boston-bizunlocked",
+      "name": "City of Boston",
+      "sector": "Government",
+      "city": "Boston",
+      "website": "https://www.boston.gov/",
+      "sourceUrl": "https://www.boston.gov/departments/small-business-development/bizunlocked-boston-business-access-program",
+      "contactName": "BizUnlocked Boston — Office of Small Business",
+      "contactRole": "Free business access program; applications expected Jan 2027; info session Jan 11 at 11 AM (confirm registration).",
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-boston-studio-290",
+      "name": "City of Boston",
+      "sector": "Government",
+      "city": "Boston",
+      "website": "https://www.boston.gov/",
+      "sourceUrl": "https://search.boston.gov/departments/arts-and-culture/project/arts-and-culture-290-north-beacon",
+      "contactName": "Studio 290 — Arts & Culture",
+      "contactRole": "Creative pop-up expression of interest in Brighton; confirm apparel eligibility, dates and fees with organizer.",
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-boston-supplier-diversity-2027",
+      "name": "City of Boston",
+      "sector": "Government",
+      "city": "Boston",
+      "website": "https://www.boston.gov/",
+      "sourceUrl": "https://www.boston.gov/departments/supplier-diversity",
+      "contactName": "Supplier Diversity — Certification Office",
+      "contactRole": "2027 certification office hours Wednesdays 11 AM–1 PM from Jan 6; confirm current schedule. MBE/SBE support.",
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-boston-fy27-buying-plan",
+      "name": "City of Boston",
+      "sector": "Government",
+      "city": "Boston",
+      "website": "https://www.boston.gov/",
+      "sourceUrl": "https://search.boston.gov/news/city-boston-has-published-fy27-buying-plan",
+      "contactName": "Procurement — FY27 Buying Plan",
+      "contactRole": "Review apparel, uniform and promotional merchandise forecast; no specific open contract verified.",
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-nathika-events",
+      "name": "Nathika Events LLC",
+      "sector": "Organizations",
+      "city": "Cambridge / Boston",
+      "website": "https://nathikaevents.com/",
+      "sourceUrl": "https://nathikaevents.com/",
+      "contactName": "2027 festival vendor applications",
+      "contactRole": "Apr 17, Jun 27, Sep 25, Nov 7; winter market Feb 21/28 and Mar 7/14. Retail/craft accepted; confirm apparel and fees.",
+      "email": "nathikaevents@yahoo.com",
+      "aliases": [
+        "Nathika Events",
+        "Thai Cultural Festivals"
+      ],
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-brighton-bazaar",
+      "name": "The Brighton Bazaar",
+      "sector": "Organizations",
+      "city": "Brighton",
+      "website": "https://linktr.ee/thebrightonbazaar",
+      "sourceUrl": "https://linktr.ee/thebrightonbazaar",
+      "contactName": "Retromania vendor inquiry",
+      "contactRole": "Feb 20–21, 2027; check application status, fees and apparel eligibility; no booking confirmed.",
+      "aliases": [
+        "Brighton Bazaar",
+        "Retromania"
+      ],
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-boston-public-market",
+      "name": "Boston Public Market",
+      "sector": "Organizations",
+      "city": "Boston",
+      "website": "https://bostonpublicmarket.org/",
+      "sourceUrl": "https://bostonpublicmarket.org/about-us/become-a-vendor/",
+      "contactName": "Vendor / pop-up inquiries",
+      "contactRole": "Rolling pop-up inquiry; New England-produced goods; confirm apparel acceptance, dates and fees before applying.",
+      "aliases": [
+        "Boston Public Market Association",
+        "BPMA"
+      ],
+      "researchDate": "2026-12-28"
+    },
+    {
+      "id": "202612-sbn-local-food-festival",
+      "name": "Sustainable Business Network of Massachusetts",
+      "sector": "Organizations",
+      "city": "Boston",
+      "website": "https://www.bostonlocalfood.org/",
+      "sourceUrl": "https://www.bostonlocalfood.org/bostonlocalfoodfestival/",
+      "contactName": "Kerry — Boston Local Food Festival",
+      "contactRole": "Sept 19, 2027; pitch volunteer apparel, uniforms and promotional merchandise. Prospect only; not an advertised contract.",
+      "email": "kerry@sbnmass.org",
+      "aliases": [
+        "Boston Local Food Festival",
+        "Sustainable Business Network of MA",
+        "SBN Massachusetts",
+        "SBN Mass"
+      ],
+      "researchDate": "2026-12-28"
     }
   ]
 }
