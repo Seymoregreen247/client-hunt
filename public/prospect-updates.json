@@ -2483,6 +2483,108 @@
         "BECMA"
       ],
       "researchDate": "2026-12-28"
+    },
+    {
+      "id": "mother-caroline-academy",
+      "name": "Mother Caroline Academy",
+      "sector": "Schools",
+      "city": "Dorchester",
+      "website": "https://mcaec.org/",
+      "sourceUrl": "https://mcaec.org/",
+      "phone": "617-427-1177",
+      "email": "mcaec@mcaec.org",
+      "aliases": [
+        "MCA",
+        "Mother Caroline Academy and Education Center"
+      ],
+      "researchDate": "2026-12-30"
+    },
+    {
+      "id": "boston-green-academy",
+      "name": "Boston Green Academy",
+      "sector": "Schools",
+      "city": "Brighton",
+      "website": "https://www.bostongreenacademy.org/",
+      "sourceUrl": "https://www.bostongreenacademy.org/contact-us",
+      "phone": "617-635-9860",
+      "email": "info@bostongreenacademy.org",
+      "aliases": [
+        "BGA"
+      ],
+      "researchDate": "2026-12-30"
+    },
+    {
+      "id": "covent-restaurant-group",
+      "name": "Covent Restaurant Group",
+      "sector": "Restaurants & Food",
+      "city": "Boston",
+      "website": "https://www.crgfoodboston.com/",
+      "sourceUrl": "https://www.crgfoodboston.com/contact",
+      "phone": "508-202-1978",
+      "email": "info@crgfoodboston.com",
+      "aliases": [
+        "Covent Restaurant Group Inc."
+      ],
+      "researchDate": "2026-12-30"
+    },
+    {
+      "id": "nautilus-pier-4",
+      "name": "Nautilus Pier 4",
+      "sector": "Restaurants & Food",
+      "city": "Boston",
+      "website": "https://www.thenautilus.com/",
+      "sourceUrl": "https://www.thenautilus.com/pages/contact",
+      "phone": "857-957-0998",
+      "email": "eat@nautilusp4.com",
+      "aliases": [
+        "Nautilus Boston",
+        "The Nautilus Pier 4"
+      ],
+      "researchDate": "2026-12-30"
+    },
+    {
+      "id": "dipierro-construction",
+      "name": "DiPierro Construction",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.dipierroconstruction.com/",
+      "sourceUrl": "https://www.dipierroconstruction.com/contact/",
+      "phone": "617-592-6447",
+      "email": "info@dipierroconstruction.com",
+      "aliases": [
+        "Di Pierro Construction"
+      ],
+      "researchDate": "2026-12-30"
+    },
+    {
+      "id": "brc-construction-group",
+      "name": "BRC Construction Group",
+      "sector": "Construction",
+      "city": "Charlestown",
+      "website": "https://brcboston.com/",
+      "sourceUrl": "https://brcboston.com/get-in-touch/",
+      "phone": "800-272-0676",
+      "email": "info@brcboston.com",
+      "aliases": [
+        "BRC Boston",
+        "BRC Construction Group LLC"
+      ],
+      "researchDate": "2026-12-30"
+    },
+    {
+      "id": "columbia-construction-boston",
+      "name": "Columbia Construction — Boston",
+      "sector": "Construction",
+      "city": "Boston",
+      "website": "https://www.columbiacc.com/",
+      "sourceUrl": "https://www.columbiacc.com/contact/",
+      "phone": "978-664-9500",
+      "email": "info@columbiacc.com",
+      "aliases": [
+        "Columbia Construction",
+        "Columbia Contracting"
+      ],
+      "researchDate": "2026-12-30"
     }
   ]
 }
